@@ -16,10 +16,10 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 ## Processed
 
-- [x] #001 | https://job-boards.greenhouse.io/emergentlabsinc/jobs/4407939009 | Emergent | Enterprise Account Executive | 4.5/5 | PDF ✅
-- [x] #002 | https://job-boards.greenhouse.io/datadog/jobs/8184643 | Datadog | Strategic Account Executive | 4.2/5 | PDF ✅
-- [x] #003 | https://job-boards.greenhouse.io/databricks/jobs/8826668002 | Databricks | Strategic Core Account Executive - Conglomerates | 3.8/5 | PDF ✅
-- [x] #004 | https://job-boards.greenhouse.io/okta/jobs/8003027 | Okta | Enterprise Account Executive, Bengaluru | 4.2/5 | PDF ✅
+- [x] #001 | https://job-boards.greenhouse.io/emergentlabsinc/jobs/4407939009 | Emergent | Enterprise Account Executive | 4.2/5 | PDF ✅
+- [x] #002 | https://job-boards.greenhouse.io/datadog/jobs/8184643 | Datadog | Strategic Account Executive | 4.1/5 | PDF ✅
+- [x] #003 | https://job-boards.greenhouse.io/databricks/jobs/8826668002 | Databricks | Strategic Core Account Executive - Conglomerates | 3.5/5 | PDF ✅
+- [x] #004 | https://job-boards.greenhouse.io/okta/jobs/8003027 | Okta | Enterprise Account Executive, Bengaluru | 4.0/5 | PDF ✅
 - [x] #005 | https://job-boards.greenhouse.io/mongodb/jobs/8400062 | MongoDB | Regional Director, Enterprise, Growth | 2.2/5 | PDF ❌
 
 - [x] https://jobs.ashbyhq.com/n8n/40332dfe-2da2-4655-b343-87d847134b8e | n8n | Enterprise Account Executive, Majors (Remote, US West) | California, United States · Washington, United States · United States · Colorado, United States · Texas, United States · Remote | posted: 2026-10-31 | skipped: US-only, outside Bengaluru
