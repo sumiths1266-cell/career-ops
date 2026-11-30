@@ -7,14 +7,14 @@ Enterprise Account Executive / Sr. Manager - Sales. About 7 years in tech sales 
 
 | # | Archetype | What they buy (your proof) |
 |---|-----------|----------------------------|
-| 1 | **Enterprise Account Executive (AI / SaaS / GenAI)** | Full-cycle enterprise selling; 140% of a ₹8 Cr quota on Inference & Agentic AI at Paytm |
-| 2 | **Senior Manager - Enterprise Sales (AI / GenAI)** | Owns Paytm's enterprise AI portfolio quota; cross-functional deal teams |
+| 1 | **Enterprise Account Executive (AI / SaaS / GenAI)** | Full-cycle enterprise selling of Inference & Agentic AI at Paytm; ₹1–4 Cr ACV deals |
+| 2 | **Senior Manager - Enterprise Sales (AI / GenAI)** | Leads enterprise sales for Paytm's AI portfolio; cross-functional deal teams |
 | 3 | **Strategic Account Executive (SaaS)** | C-suite relationships, multi-stakeholder deals, Fortune 500 SaaS at Radancy |
 
 Analog titles that also count: Account Director, Enterprise Account Manager, Key Account Manager (enterprise tech), Senior AE.
 
 ## Proof Points (use exact metrics in matching)
-- Paytm: 140% of a ₹8 Cr annual quota; ₹1–4 Cr ACV deals in Inference and Agentic AI
+- Paytm: ₹1–4 Cr ACV deals in Inference and Agentic AI (since July 2026)
 - Radancy: 110–120% of a $1M+ annual target; $80K–$150K ACV deals; India + Singapore
 - Radancy: ROI business cases to C-suite improved meeting-to-deal conversion by 35%
 - HackerEarth: revived dormant opportunities, +25% active opportunities in two quarters

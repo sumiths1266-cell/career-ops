@@ -4,38 +4,38 @@
 
 ## Professional Summary
 
-Enterprise Account Executive driving B2B technology and SaaS sales across India and Singapore, with a focus on enterprise AI, automation, and complex solution selling. Currently leading enterprise sales for Paytm's Inference and Agentic AI portfolio, managing a ₹8 Cr annual quota and achieving 140% attainment, with experience closing ₹1–4 Cr ACV deals. Proven track record of building executive relationships, creating strategic pipelines, navigating complex buying cycles, and partnering cross-functionally to deliver high-value technology solutions to enterprise customers.
+Enterprise Account Executive driving B2B technology and SaaS sales across India and Singapore, with a focus on enterprise AI, automation, and complex solution selling. Currently leading enterprise sales for Paytm's Inference and Agentic AI portfolio, with experience closing ₹1–4 Cr ACV deals. Proven track record of building executive relationships, creating strategic pipelines, navigating complex buying cycles, and partnering cross-functionally to deliver high-value technology solutions to enterprise customers.
 
 ## Work Experience
 
 ### Paytm
 
 **Sr. Manager - Sales | Agentic AI & Inference**
-July 2025 – Present
+July 2026 – Present
 
-- Own enterprise sales for Paytm's Inference and Agentic AI portfolio, managing a ₹8 Cr annual quota across strategic enterprise accounts and consistently delivering 140% of quota.
+- Drive enterprise sales for Paytm's Inference and Agentic AI portfolio, engaging strategic accounts, building executive relationships, and leading complex, high-value sales cycles to accelerate revenue growth.
 - Drive full-cycle enterprise sales from outbound prospecting and executive engagement through discovery, solution positioning, commercial negotiations, and deal closure, with ACVs ranging from ₹1–4 Cr.
 - Build and manage strategic relationships with senior business, technology, digital, and operations leaders, identifying high-value opportunities for AI-led automation, intelligent agents, and enterprise AI adoption.
-- Develop account strategies and qualified pipeline across large enterprise organizations through targeted outbound prospecting, stakeholder mapping, account-based selling, and C-suite engagement.
+- Develop account strategies and qualified pipeline across large enterprise organisations through targeted outbound prospecting, stakeholder mapping, account-based selling, and C-suite engagement.
 - Lead consultative discovery with enterprise customers to understand complex business workflows and translate them into relevant Inference and Agentic AI use cases with measurable business value.
 - Partner with product, solutioning, engineering, and business teams to develop customer-specific AI solutions, proposals, and business cases, aligning technical capabilities with enterprise requirements.
 - Navigate complex, multi-stakeholder enterprise buying cycles involving business leadership, technology teams, procurement, finance, and executive sponsors to accelerate opportunities from evaluation to closure.
 - Bring customer and market insights back to product and leadership teams, helping refine AI positioning, use cases, sales messaging, and go-to-market strategy for Paytm's emerging enterprise AI business.
 
-### Radancy -- India and Singapore
+### Radancy
 
 **Enterprise Account Executive**
-June 2023 – July 2025
+June 2023 – July 2026
 
-- Part of a global technology company delivering enterprise SaaS solutions to Fortune 500 organizations, helping clients improve their digital strategy, marketing performance, and business outcomes.
+- Part of a global technology company delivering enterprise SaaS solutions to Fortune 500 organisations, helping clients improve their digital strategy, marketing performance, and business outcomes.
 - Managed full-cycle enterprise sales across India and Singapore, from outbound prospecting and discovery to negotiation and deal closure, driving consistent new business revenue.
 - Consistently closed new business at or above quota, owning a $1M+ annual revenue target and achieving 110–120% of quota through disciplined pipeline management and opportunity qualification.
 - Conducted 15–20 strategic discovery meetings per month with senior decision-makers and business leaders to identify operational challenges and align technology solutions with their strategic goals.
 - Created and delivered ROI-driven business cases and executive presentations to C-suite stakeholders, improving meeting-to-deal conversion by 35%.
-- Partnered with solution consultants and internal teams to design customized proposals and close enterprise deals averaging $80K–$150K ACV.
-- Leveraged Gong and LinkedIn Sales Navigator to analyse sales conversations, refine messaging, and optimize outreach — resulting in a 25% increase in engagement and conversion.
+- Partnered with solution consultants and internal teams to design customised proposals and close enterprise deals averaging $80K–$150K ACV.
+- Leveraged Gong and LinkedIn Sales Navigator to analyse sales conversations, refine messaging, and optimise outreach — resulting in a 25% increase in engagement and conversion.
 - Collaborated closely with marketing, product, and leadership teams to share market insights, strengthen go-to-market strategy, and improve win rates across key accounts.
-- Recognized for expanding enterprise accounts and contributing to double-digit regional revenue growth.
+- Recognised for expanding enterprise accounts and contributing to double-digit regional revenue growth.
 
 ### HackerEarth
 

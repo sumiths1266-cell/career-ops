@@ -24,7 +24,7 @@ Enterprise B2B sales roles at AI, SaaS and GenAI companies, based in Bengaluru.
 
 | If the role is... | Emphasize about you... | Proof point sources |
 |-------------------|------------------------|---------------------|
-| Enterprise AE (AI / GenAI) | Paytm Inference & Agentic AI sales: 140% of a ₹8 Cr quota, ₹1–4 Cr ACV deals, workflow-to-AI-use-case discovery | cv.md (Paytm) |
+| Enterprise AE (AI / GenAI) | Paytm Inference & Agentic AI sales: ₹1–4 Cr ACV deals, workflow-to-AI-use-case discovery | cv.md (Paytm) |
 | Enterprise AE (SaaS) | Radancy: 110–120% of a $1M+ target, $80K–$150K ACV, Fortune 500 clients, India + Singapore | cv.md (Radancy) |
 | Sr. Manager / Enterprise Sales | Portfolio ownership, cross-functional deal teams, feeding market insight into positioning and GTM | cv.md (Paytm, Radancy) |
 | Strategic AE | Executive relationships, stakeholder mapping, multi-stakeholder buying cycles, account expansion | cv.md (Paytm, Radancy, HackerEarth) |
@@ -35,7 +35,7 @@ Enterprise B2B sales roles at AI, SaaS and GenAI companies, based in Bengaluru.
 |---------------|---------------------|---------------------|
 | Seed / Series A | Founding / First Enterprise AE | Has sold enterprise AI from an emerging business line (Paytm) |
 | Series B-C | Senior / Enterprise AE | Full-cycle enterprise selling with consistent over-attainment |
-| Series D+ / public | Enterprise or Strategic AE, Sr. Manager - Sales | Already at Sr. Manager title with a ₹8 Cr quota |
+| Series D+ / public | Enterprise or Strategic AE, Sr. Manager - Sales | Already at Sr. Manager title selling enterprise AI |
 
 **Rule of thumb:** the earlier the stage, the more "build it from nothing" your
 pitch should be; the later the stage, the more it should map to their existing
@@ -44,14 +44,14 @@ up than to recover from an over-reach.
 
 ## Your Exit Narrative
 
-Progression from SDR (Convin.ai) to SMB AE (HackerEarth), to Enterprise AE (Radancy, India + Singapore), to Sr. Manager - Sales for Paytm's Inference and Agentic AI portfolio. Next step: a larger enterprise AI / SaaS sales role in Bengaluru.
+Progression from SDR (Convin.ai) to SMB AE (HackerEarth), to Enterprise AE (Radancy, India + Singapore, 2023–2026), to Sr. Manager - Sales for Paytm's Inference and Agentic AI portfolio. Next step: a larger enterprise AI / SaaS sales role in Bengaluru.
 - **In PDF Summaries:** Bridge from past to future
 - **In STAR stories:** Reference proof points from cv.md
 - **In Draft Answers:** The transition narrative appears in the first response
 
 ## Your Cross-cutting Advantage
 
-Frame profile as **"Enterprise seller who already sells AI"**: consultative discovery that turns complex enterprise workflows into Inference and Agentic AI use cases, backed by consistent over-attainment (140% at Paytm, 110–120% at Radancy).
+Frame profile as **"Enterprise seller who already sells AI"**: consultative discovery that turns complex enterprise workflows into Inference and Agentic AI use cases, backed by consistent over-attainment (110–120% of a $1M+ target at Radancy).
 
 ## Your Portfolio / Demo
 

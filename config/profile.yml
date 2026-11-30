@@ -60,7 +60,7 @@ narrative:
     - "Consultative discovery that maps workflows to AI use cases"
   # Proof points — projects, articles, case studies with measurable impact
   proof_points:
-    - { name: "Paytm: Inference and Agentic AI enterprise sales", url: "", hero_metric: "140% attainment on a ₹8 Cr annual quota; ₹1–4 Cr ACV deals" }
+    - { name: "Paytm: Inference and Agentic AI enterprise sales", url: "", hero_metric: "₹1–4 Cr ACV enterprise AI deals" }
     - { name: "Radancy: enterprise SaaS, India and Singapore", url: "", hero_metric: "110–120% of a $1M+ annual target; $80K–$150K ACV deals" }
   # Optional: dashboard/demo URL with credentials
   # dashboard:
